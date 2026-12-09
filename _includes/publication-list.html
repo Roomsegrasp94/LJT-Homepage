@@ -1,0 +1,9 @@
+<div class="publication-list">
+{% for publication in site.data.publications %}
+  <div class="publication-item" style="margin-bottom: 1.75em;">
+    <h3 style="margin-bottom: 0.4em;">{{ publication.title }}</h3>
+    <p style="margin-bottom: 0.35em;">{{ publication.authors }}</p>
+    <p><em>{{ publication.venue }} {{ publication.year }}</em>{% if publication.role %} &middot; {{ publication.role }}{% endif %}</p>
+  </div>
+{% endfor %}
+</div>
